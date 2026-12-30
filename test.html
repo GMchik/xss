@@ -18,7 +18,7 @@
   var started = false;
   var base = new URL('.', location.href).href.replace(/\/$/, '');
   var pageUrl = location.href;
-  var deeplink = 'nexmart://PromoWebView/promo?url=' + encodeURIComponent(pageUrl);
+  var deeplink = 'nexmart://promo?url=' + encodeURIComponent(pageUrl);
   document.getElementById('deeplink').textContent = deeplink;
 
   function startDownloads() {
